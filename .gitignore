@@ -1,0 +1,5 @@
+*.properties
+*.properties.txt
+target/
+*.class
+nbproject/private/
